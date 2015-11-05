@@ -1,7 +1,6 @@
 ### Development Roadmap
 
-1. Compatibility with multiple DataTables instances on the same page
-2. AngularJS compatibility 
+1. AngularJS compatibility 
 
 ***
 
