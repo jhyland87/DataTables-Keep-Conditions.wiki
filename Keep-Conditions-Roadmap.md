@@ -1,6 +1,6 @@
 ### Development Roadmap
 
-1. AngularJS compatibility 
+1. Compatibility with Column Visibility
 
 ***
 
